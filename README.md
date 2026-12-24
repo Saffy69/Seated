@@ -8,6 +8,22 @@ Over 130 million people worldwide use a wheelchair—and millions more shop from
 
 ---
 
+## Screenshots
+
+### 1. Seated-First Virtual Fitting Room (`87/100 · Seated-Ready`)
+![Seated Fitting Room — Washed Indigo Denim Jacket](docs/screenshots/01-fitting-room-seated.png)
+
+### 2. High-Risk Wheel-Snag Alert & Interactive Zone Pins (`36/100 · High Seated Risk`)
+![High-Risk Wheel-Snag Alert — Crimson Wool Coat](docs/screenshots/02-high-risk-wheel-snag.png)
+
+### 3. Printable Tailor & Adaptive Fit Spec Card
+![Tailor & Adaptive Fit Spec Card](docs/screenshots/03-tailor-fit-card.png)
+
+### 4. Standing vs. Seated Live Clothsy AI Proof (`/why-seated`)
+![Standing vs. Seated Comparison](docs/screenshots/04-standing-vs-seated.png)
+
+---
+
 ## Key Features
 
 - **Seated-First Virtual Try-On (`/`)**: Upload a seated/wheelchair portrait (or try instantly with the built-in rights-cleared *Disabled And Here* seated model) and see how garments actually drape over a seated torso—preserving the wheelchair frame, armrests, wheels, and face with zero hallucinated standing legs.

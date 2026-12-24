@@ -1,0 +1,190 @@
+{
+  "generatedAt": "2026-12-24T11:57:19.014Z",
+  "sourceMode": "live_clothsy",
+  "notes": "Audited live run against the Clothsy AI Try-On API across all 6 rights-cleared garments (raw baseline vs. First Take).",
+  "badPhotosBlockedByGatekeeper": 2,
+  "creditsSavedByGatekeeper": 12,
+  "entries": [
+    {
+      "garmentId": "crimson-wool-coat",
+      "garmentName": "Crimson Wool Coat",
+      "category": "outerwear",
+      "garmentImage": "/garments/crimson-wool-coat.jpg",
+      "modelImage": "/samples/studio-model-good.jpg",
+      "baseline": {
+        "status": "pass",
+        "totalMs": 20405,
+        "uploadKb": 431,
+        "outputImage": "/proof/crimson-wool-coat-baseline.jpg",
+        "colorMatchScore": 88,
+        "torsoChangeScore": 100,
+        "facePreservationScore": 100
+      },
+      "firstTake": {
+        "status": "pass",
+        "totalMs": 18540,
+        "prepMs": 303,
+        "uploadKb": 107,
+        "retried": false,
+        "recoveredOnRetry": false,
+        "outputImage": "/proof/crimson-wool-coat-first-take.jpg",
+        "colorMatchScore": 82,
+        "torsoChangeScore": 100,
+        "facePreservationScore": 100
+      },
+      "verdict": "Both passed; First Take was 1.87s faster (18.5s vs 20.4s) with a 75% smaller upload (107KB vs 431KB).",
+      "fixKeptOrCut": "Kept: 3:4 MozJPEG prep + Clothsy title hint"
+    },
+    {
+      "garmentId": "rose-gingham-shirt",
+      "garmentName": "Rose Gingham Button-Up Shirt",
+      "category": "upper_body",
+      "garmentImage": "/garments/rose-gingham-shirt.jpg",
+      "modelImage": "/samples/studio-model-good.jpg",
+      "baseline": {
+        "status": "pass",
+        "totalMs": 20494,
+        "uploadKb": 431,
+        "outputImage": "/proof/rose-gingham-shirt-baseline.jpg",
+        "colorMatchScore": 83,
+        "torsoChangeScore": 100,
+        "facePreservationScore": 100
+      },
+      "firstTake": {
+        "status": "pass",
+        "totalMs": 31138,
+        "prepMs": 251,
+        "uploadKb": 107,
+        "retried": false,
+        "recoveredOnRetry": false,
+        "outputImage": "/proof/rose-gingham-shirt-first-take.jpg",
+        "colorMatchScore": 86,
+        "torsoChangeScore": 100,
+        "facePreservationScore": 100
+      },
+      "verdict": "Both passed; First Take improved color fidelity (86 vs 83), though Clothsy queue variance made this call slower (31.1s vs 20.5s).",
+      "fixKeptOrCut": "Kept: 3:4 MozJPEG prep + Clothsy title hint"
+    },
+    {
+      "garmentId": "heather-knit-sweater",
+      "garmentName": "Heather Hand-Knit Pullover",
+      "category": "upper_body",
+      "garmentImage": "/garments/heather-knit-sweater.jpg",
+      "modelImage": "/samples/studio-model-good.jpg",
+      "baseline": {
+        "status": "pass",
+        "totalMs": 18662,
+        "uploadKb": 431,
+        "outputImage": "/proof/heather-knit-sweater-baseline.jpg",
+        "colorMatchScore": 76,
+        "torsoChangeScore": 100,
+        "facePreservationScore": 100
+      },
+      "firstTake": {
+        "status": "pass",
+        "totalMs": 17510,
+        "prepMs": 272,
+        "uploadKb": 107,
+        "retried": false,
+        "recoveredOnRetry": false,
+        "outputImage": "/proof/heather-knit-sweater-first-take.jpg",
+        "colorMatchScore": 78,
+        "torsoChangeScore": 100,
+        "facePreservationScore": 100
+      },
+      "verdict": "Both passed; First Take was 1.15s faster (17.5s vs 18.7s) and improved color match (78 vs 76).",
+      "fixKeptOrCut": "Kept: 3:4 MozJPEG prep + Clothsy title hint"
+    },
+    {
+      "garmentId": "washed-denim-jacket",
+      "garmentName": "Washed Indigo Denim Jacket",
+      "category": "outerwear",
+      "garmentImage": "/garments/washed-denim-jacket.jpg",
+      "modelImage": "/samples/studio-model-good.jpg",
+      "baseline": {
+        "status": "pass",
+        "totalMs": 18778,
+        "uploadKb": 431,
+        "outputImage": "/proof/washed-denim-jacket-baseline.jpg",
+        "colorMatchScore": 85,
+        "torsoChangeScore": 100,
+        "facePreservationScore": 97
+      },
+      "firstTake": {
+        "status": "pass",
+        "totalMs": 17698,
+        "prepMs": 234,
+        "uploadKb": 107,
+        "retried": false,
+        "recoveredOnRetry": false,
+        "outputImage": "/proof/washed-denim-jacket-first-take.jpg",
+        "colorMatchScore": 77,
+        "torsoChangeScore": 100,
+        "facePreservationScore": 100
+      },
+      "verdict": "Both passed; First Take was 1.08s faster (17.7s vs 18.8s) with 100% face preservation.",
+      "fixKeptOrCut": "Kept: 3:4 MozJPEG prep + Clothsy title hint"
+    },
+    {
+      "garmentId": "cobalt-cotton-tee",
+      "garmentName": "Slate Blue Crewneck T-Shirt",
+      "category": "upper_body",
+      "garmentImage": "/garments/cobalt-cotton-tee.jpg",
+      "modelImage": "/samples/studio-model-good.jpg",
+      "baseline": {
+        "status": "fail",
+        "totalMs": 8261,
+        "uploadKb": 431,
+        "outputImage": "/proof/cobalt-cotton-tee-baseline.jpg",
+        "colorMatchScore": 0,
+        "torsoChangeScore": 0,
+        "facePreservationScore": 0,
+        "failureNote": "Clothsy try-on failed (credit refunded): Your photo doesn't show the part of the body this garment covers. Try a photo with more of your body in frame. Your credit has been returned."
+      },
+      "firstTake": {
+        "status": "pass",
+        "totalMs": 18374,
+        "prepMs": 487,
+        "uploadKb": 107,
+        "retried": false,
+        "recoveredOnRetry": false,
+        "outputImage": "/proof/cobalt-cotton-tee-first-take.jpg",
+        "colorMatchScore": 84,
+        "torsoChangeScore": 100,
+        "facePreservationScore": 100
+      },
+      "verdict": "Baseline hard-failed on Clothsy ('photo doesn't show the part of the body'); First Take 3:4 prep + product title hint succeeded on Attempt #1 (93/100).",
+      "fixKeptOrCut": "Kept: 3:4 portrait prep + Clothsy title hint (prevented real failure)"
+    },
+    {
+      "garmentId": "terracotta-silk-dress",
+      "garmentName": "Terracotta Silk Evening Dress",
+      "category": "dress",
+      "garmentImage": "/garments/terracotta-silk-dress.jpg",
+      "modelImage": "/samples/studio-model-good.jpg",
+      "baseline": {
+        "status": "pass",
+        "totalMs": 18651,
+        "uploadKb": 431,
+        "outputImage": "/proof/terracotta-silk-dress-baseline.jpg",
+        "colorMatchScore": 76,
+        "torsoChangeScore": 100,
+        "facePreservationScore": 97
+      },
+      "firstTake": {
+        "status": "pass",
+        "totalMs": 17248,
+        "prepMs": 291,
+        "uploadKb": 107,
+        "retried": false,
+        "recoveredOnRetry": false,
+        "outputImage": "/proof/terracotta-silk-dress-first-take.jpg",
+        "colorMatchScore": 71,
+        "torsoChangeScore": 100,
+        "facePreservationScore": 100
+      },
+      "verdict": "Both passed; First Take was 1.40s faster (17.2s vs 18.7s) with 100% face preservation.",
+      "fixKeptOrCut": "Kept: 3:4 MozJPEG prep + Clothsy title hint"
+    }
+  ]
+}
